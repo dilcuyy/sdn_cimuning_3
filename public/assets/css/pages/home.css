@@ -1,0 +1,487 @@
+/* =========================================================================
+   HOME PAGE STYLES - SDN PADURENAN 1
+   ========================================================================= */
+
+/* 1. Hero Section */
+.hero-wrapper {
+    position: relative;
+    height: 85vh;
+    min-height: 600px;
+    background-color: var(--dark-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5; /* Dark overlay effect */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: var(--white);
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 2rem 1.5rem;
+}
+
+.hero-content h1 {
+    color: var(--white);
+    font-size: 2.25rem;
+    line-height: 1.25;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.hero-title-main {
+    font-size: 3.75rem;
+    font-weight: 800;
+    display: block;
+    margin-top: 0.5rem;
+}
+
+.hero-content p {
+    font-size: 1.15rem;
+    margin-bottom: 2.5rem;
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1.25rem;
+    justify-content: center;
+}
+
+/* 2. Tentang Kami Section (Summary) */
+.about-summary-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.about-summary-img-wrapper {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+}
+
+.about-summary-img-wrapper img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 20px;
+}
+
+.about-summary-text h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--dark-color);
+}
+
+.about-summary-text .desc-1 {
+    font-size: 1rem;
+    margin-bottom: 1.25rem;
+    color: var(--text-color);
+}
+
+.about-summary-text p {
+    font-size: 0.95rem;
+    color: var(--text-color);
+}
+
+.about-features-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.feature-item {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center; /* Centered feature icon and title */
+}
+
+.feature-icon-circle {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #d1fae5; /* Light green circle background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #10b981; /* Green icon color */
+    flex-shrink: 0;
+    font-size: 0.75rem;
+}
+
+.feature-item-content h4 {
+    font-size: 0.95rem;
+    color: var(--dark-color);
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+/* 3. Visi & Misi Card Preview */
+.visions-section {
+    background-color: #f0f7ff; /* Light blue background matching screenshot */
+}
+
+.visions-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.vision-mision-card {
+    background-color: var(--white);
+    border-radius: 16px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    border: 1px solid var(--border-color);
+}
+
+.card-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%; /* Circular icon wrap */
+    background-color: #dbeafe; /* Light blue */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #3b82f6; /* Blue icon */
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.card-icon-wrapper.mission {
+    background-color: #d1fae5; /* Light green */
+    color: #10b981; /* Green icon */
+}
+
+.card-info h3 {
+    margin-bottom: 1rem;
+    font-size: 1.35rem;
+    color: #1e3a5f;
+}
+
+.card-info .vision-text {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: var(--text-color);
+}
+
+.mission-list {
+    list-style-type: disc;
+    margin-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.mission-list li {
+    font-size: 0.95rem;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* 4. Statistics Banner */
+.stats-banner {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #1e40af 100%);
+    color: var(--white);
+    padding: 3.5rem 0;
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+.stat-card h3 {
+    color: var(--white);
+    font-size: 3.25rem;
+    font-weight: 800;
+    margin-bottom: 0.25rem;
+    font-family: var(--font-heading);
+}
+
+.stat-card p {
+    font-size: 1rem;
+    margin-bottom: 0;
+    opacity: 0.95;
+    font-weight: 500;
+}
+
+/* 5. Library Section Preview */
+.section-header {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 3.5rem;
+}
+
+.section-header h2 {
+    font-size: 2.25rem;
+    margin-bottom: 0.75rem;
+    color: #1e3a5f;
+}
+
+.section-header p {
+    font-size: 0.95rem;
+    color: var(--text-color);
+}
+
+.title-underline {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 6px;
+}
+
+.title-underline::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background-color: var(--secondary-color); /* Center gold underline */
+    border-radius: 2px;
+}
+
+.books-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* 5 columns grid matching layout */
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+}
+
+.book-card {
+    background-color: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.book-cover-wrapper {
+    position: relative;
+    padding-top: 140%; /* Aspect Ratio */
+    background-color: var(--light-bg);
+    overflow: hidden;
+}
+
+.book-cover-wrapper::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    box-shadow: inset 0 0 35px rgba(30, 58, 138, 0.25); /* Navy inner shade overlay */
+    pointer-events: none;
+    z-index: 1;
+    transition: var(--transition);
+}
+
+.book-card:hover .book-cover-wrapper::after {
+    box-shadow: inset 0 0 45px rgba(30, 58, 138, 0.4); /* Deepen navy shade on hover */
+}
+
+.book-cover-wrapper img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.book-info-block {
+    padding: 0.75rem 0.5rem;
+    text-align: center;
+    color: var(--white);
+}
+
+.book-info-block h4 {
+    color: var(--white);
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.book-info-block p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.75rem;
+    margin-bottom: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Dynamic Book Block Colors mapping screenshot */
+.book-card:nth-child(1) .book-info-block { background-color: var(--primary-color); }
+.book-card:nth-child(2) .book-info-block { background-color: var(--secondary-color); }
+.book-card:nth-child(3) .book-info-block { background-color: var(--primary-color); }
+.book-card:nth-child(4) .book-info-block { background-color: var(--primary-color); }
+.book-card:nth-child(5) .book-info-block { background-color: var(--secondary-color); }
+.book-card:nth-child(6) .book-info-block { background-color: var(--primary-color); }
+.book-card:nth-child(7) .book-info-block { background-color: var(--primary-color); }
+.book-card:nth-child(8) .book-info-block { background-color: var(--secondary-color); }
+.book-card:nth-child(9) .book-info-block { background-color: var(--primary-color); }
+.book-card:nth-child(10) .book-info-block { background-color: var(--primary-color); }
+
+/* 6. Gallery Section Preview */
+.gallery-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+    align-items: start; /* Prevents items stretching vertically */
+}
+
+.gallery-card {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    aspect-ratio: 4/3;
+}
+
+.gallery-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 12px;
+}
+
+.gallery-card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0) 40%, rgba(15, 23, 42, 0.8) 100%);
+    opacity: 0;
+    display: flex;
+    align-items: flex-end;
+    padding: 1.5rem;
+    color: var(--white);
+    transition: var(--transition);
+    z-index: 2;
+}
+
+.gallery-card-info h4 {
+    color: var(--white);
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.gallery-card-info p {
+    font-size: 0.85rem;
+    opacity: 0.8;
+    margin-bottom: 0;
+}
+
+.gallery-card:hover .gallery-card-overlay {
+    opacity: 1;
+}
+
+.center-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+/* Responsiveness */
+@media (max-width: 992px) {
+    .about-summary-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+    
+    .books-preview-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .gallery-preview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 1.75rem;
+    }
+    
+    .hero-title-main {
+        font-size: 2.5rem;
+    }
+    
+    .books-preview-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-actions {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .about-features-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .books-preview-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+    }
+    
+
+    
+    .gallery-preview-grid {
+        grid-template-columns: 1fr;
+    }
+}

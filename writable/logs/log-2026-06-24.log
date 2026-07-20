@@ -1,0 +1,11 @@
+ERROR - 2026-06-24 15:05:26 --> You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'WHERE 1=1' at line 1
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('DELETE FROM `borrowings`; WHERE 1=1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `borrowings`;')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `borrowings`;')
+ 4 APPPATH\Commands\SeedPerpustakaan.php(142): CodeIgniter\Database\BaseConnection->query('DELETE FROM `borrowings`;')
+ 5 SYSTEMPATH\CLI\Commands.php(72): App\Commands\SeedPerpustakaan->run([])
+ 6 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('app:seed-perpustakaan', [])
+ 7 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+ 8 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 9 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))

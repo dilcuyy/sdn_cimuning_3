@@ -1,0 +1,356 @@
+ERROR - 2026-07-05 12:29:20 --> Cannot add or update a child row: a foreign key constraint fails (`sdn_cimuning_3`.`borrowings`, CONSTRAINT `fk_borrowings_admin` FOREIGN KEY (`id_admin`) REFERENCES `admins` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('
+        INSERT INTO `borrowings` (`book_id`, `student_name`, `student_class`, `borrow_date`, `return_date`, `status`, `fine_amount`, `returned_date`, `payment_proof`, `is_verified`, `id_admin`, `created_at`, `updated_at`) VALUES
+        -- Book 226: Si Anak Pintar (8 borrows)
+        (226, \'Budi Santoso\', \'4-A\', \'2026-06-01\', \'2026-06-08\', \'Returned\', 0, \'2026-06-07\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Siti Aminah\', \'5-B\', \'2026-06-02\', \'2026-06-09\', \'Returned\', 0, \'2026-06-09\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Rian Hidayat\', \'6-A\', \'2026-06-05\', \'2026-06-12\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Lani Wijaya\', \'3-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-16\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Dewi Sartika\', \'4-B\', \'2026-06-12\', \'2026-06-19\', \'Returned\', 0, \'2026-06-19\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Adi Saputra\', \'5-A\', \'2026-06-15\', \'2026-06-22\', \'Returned\', 0, \'2026-06-21\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Fitriani\', \'6-B\', \'2026-06-20\', \'2026-06-27\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        (226, \'Joni Iskandar\', \'3-B\', \'2026-06-24\', \'2026-07-01\', \'Pending\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 221: Kamus Inggris - Indonesia (6 borrows)
+        (221, \'Budi Santoso\', \'4-A\', \'2026-06-03\', \'2026-06-10\', \'Returned\', 0, \'2026-06-10\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Rian Hidayat\', \'6-A\', \'2026-06-06\', \'2026-06-13\', \'Returned\', 0, \'2026-06-12\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Adi Saputra\', \'5-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Gani Kusuma\', \'2-A\', \'2026-06-14\', \'2026-06-21\', \'Returned\', 0, \'2026-06-20\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Hana Maulida\', \'1-A\', \'2026-06-21\', \'2026-06-28\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        (221, \'Lani Wijaya\', \'3-A\', \'2026-06-24\', \'2026-07-01\', \'Pending\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 184: Kamuflase Menyelamatkanku (5 borrows)
+        (184, \'Budi Santoso\', \'4-A\', \'2026-06-04\', \'2026-06-11\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Siti Aminah\', \'5-B\', \'2026-06-08\', \'2026-06-15\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Dewi Sartika\', \'4-B\', \'2026-06-12\', \'2026-06-19\', \'Returned\', 0, \'2026-06-18\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Fitriani\', \'6-B\', \'2026-06-16\', \'2026-06-23\', \'Returned\', 0, \'2026-06-22\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Rian Hidayat\', \'6-A\', \'2026-06-22\', \'2026-06-29\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 179: Koding dan Kecerdasan Artifisial (KA) Kelas V (4 borrows)
+        (179, \'Siti Aminah\', \'5-B\', \'2026-06-05\', \'2026-06-12\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Adi Saputra\', \'5-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-16\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Joni Iskandar\', \'3-B\', \'2026-06-15\', \'2026-06-22\', \'Returned\', 0, \'2026-06-22\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Budi Santoso\', \'4-A\', \'2026-06-23\', \'2026-06-30\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 223: Anak-Anak Minyak (3 borrows)
+        (223, \'Rian Hidayat\', \'6-A\', \'2026-06-07\', \'2026-06-14\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (223, \'Fitriani\', \'6-B\', \'2026-06-14\', \'2026-06-21\', \'Returned\', 0, \'2026-06-20\', NULL, 0, 4, NOW(), NOW()),
+        (223, \'Dewi Sartika\', \'4-B\', \'2026-06-22\', \'2026-06-29\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 180: Koding dan Kecerdasan Artifisial (KA) Kelas VI (2 borrows)
+        (180, \'Rian Hidayat\', \'6-A\', \'2026-06-08\', \'2026-06-15\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (180, \'Fitriani\', \'6-B\', \'2026-06-23\', \'2026-06-30\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 1: E-Plus PAI & Budi Pekerti Kelas 1 (2 borrows)
+        (1, \'Hana Maulida\', \'1-A\', \'2026-06-09\', \'2026-06-16\', \'Returned\', 0, \'2026-06-15\', NULL, 0, 4, NOW(), NOW()),
+        (1, \'Gani Kusuma\', \'2-A\', \'2026-06-24\', \'2026-07-01\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 206: Toby Si Arsitek (1 borrow)
+        (206, \'Joni Iskandar\', \'3-B\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        
+        -- Book 168: E-Modulku Seni Rupa Kelas 4 B (1 borrow)
+        (168, \'Dewi Sartika\', \'4-B\', \'2026-06-11\', \'2026-06-18\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        
+        -- Overdue active borrowing for Budi Santoso (15 days overdue -> will trigger blacklist on sync)
+        (179, \'Budi Santoso\', \'4-A\', \'2026-06-01\', \'2026-06-09\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Overdue active borrowing for Siti Aminah (45 days overdue -> will trigger Lost and blacklist on sync)
+        (221, \'Siti Aminah\', \'5-B\', \'2026-05-01\', \'2026-05-10\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW())
+        ', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('
+        INSERT INTO `borrowings` (`book_id`, `student_name`, `student_class`, `borrow_date`, `return_date`, `status`, `fine_amount`, `returned_date`, `payment_proof`, `is_verified`, `id_admin`, `created_at`, `updated_at`) VALUES
+        -- Book 226: Si Anak Pintar (8 borrows)
+        (226, \'Budi Santoso\', \'4-A\', \'2026-06-01\', \'2026-06-08\', \'Returned\', 0, \'2026-06-07\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Siti Aminah\', \'5-B\', \'2026-06-02\', \'2026-06-09\', \'Returned\', 0, \'2026-06-09\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Rian Hidayat\', \'6-A\', \'2026-06-05\', \'2026-06-12\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Lani Wijaya\', \'3-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-16\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Dewi Sartika\', \'4-B\', \'2026-06-12\', \'2026-06-19\', \'Returned\', 0, \'2026-06-19\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Adi Saputra\', \'5-A\', \'2026-06-15\', \'2026-06-22\', \'Returned\', 0, \'2026-06-21\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Fitriani\', \'6-B\', \'2026-06-20\', \'2026-06-27\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        (226, \'Joni Iskandar\', \'3-B\', \'2026-06-24\', \'2026-07-01\', \'Pending\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 221: Kamus Inggris - Indonesia (6 borrows)
+        (221, \'Budi Santoso\', \'4-A\', \'2026-06-03\', \'2026-06-10\', \'Returned\', 0, \'2026-06-10\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Rian Hidayat\', \'6-A\', \'2026-06-06\', \'2026-06-13\', \'Returned\', 0, \'2026-06-12\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Adi Saputra\', \'5-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Gani Kusuma\', \'2-A\', \'2026-06-14\', \'2026-06-21\', \'Returned\', 0, \'2026-06-20\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Hana Maulida\', \'1-A\', \'2026-06-21\', \'2026-06-28\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        (221, \'Lani Wijaya\', \'3-A\', \'2026-06-24\', \'2026-07-01\', \'Pending\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 184: Kamuflase Menyelamatkanku (5 borrows)
+        (184, \'Budi Santoso\', \'4-A\', \'2026-06-04\', \'2026-06-11\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Siti Aminah\', \'5-B\', \'2026-06-08\', \'2026-06-15\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Dewi Sartika\', \'4-B\', \'2026-06-12\', \'2026-06-19\', \'Returned\', 0, \'2026-06-18\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Fitriani\', \'6-B\', \'2026-06-16\', \'2026-06-23\', \'Returned\', 0, \'2026-06-22\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Rian Hidayat\', \'6-A\', \'2026-06-22\', \'2026-06-29\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 179: Koding dan Kecerdasan Artifisial (KA) Kelas V (4 borrows)
+        (179, \'Siti Aminah\', \'5-B\', \'2026-06-05\', \'2026-06-12\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Adi Saputra\', \'5-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-16\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Joni Iskandar\', \'3-B\', \'2026-06-15\', \'2026-06-22\', \'Returned\', 0, \'2026-06-22\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Budi Santoso\', \'4-A\', \'2026-06-23\', \'2026-06-30\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 223: Anak-Anak Minyak (3 borrows)
+        (223, \'Rian Hidayat\', \'6-A\', \'2026-06-07\', \'2026-06-14\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (223, \'Fitriani\', \'6-B\', \'2026-06-14\', \'2026-06-21\', \'Returned\', 0, \'2026-06-20\', NULL, 0, 4, NOW(), NOW()),
+        (223, \'Dewi Sartika\', \'4-B\', \'2026-06-22\', \'2026-06-29\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 180: Koding dan Kecerdasan Artifisial (KA) Kelas VI (2 borrows)
+        (180, \'Rian Hidayat\', \'6-A\', \'2026-06-08\', \'2026-06-15\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (180, \'Fitriani\', \'6-B\', \'2026-06-23\', \'2026-06-30\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 1: E-Plus PAI & Budi Pekerti Kelas 1 (2 borrows)
+        (1, \'Hana Maulida\', \'1-A\', \'2026-06-09\', \'2026-06-16\', \'Returned\', 0, \'2026-06-15\', NULL, 0, 4, NOW(), NOW()),
+        (1, \'Gani Kusuma\', \'2-A\', \'2026-06-24\', \'2026-07-01\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 206: Toby Si Arsitek (1 borrow)
+        (206, \'Joni Iskandar\', \'3-B\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        
+        -- Book 168: E-Modulku Seni Rupa Kelas 4 B (1 borrow)
+        (168, \'Dewi Sartika\', \'4-B\', \'2026-06-11\', \'2026-06-18\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        
+        -- Overdue active borrowing for Budi Santoso (15 days overdue -> will trigger blacklist on sync)
+        (179, \'Budi Santoso\', \'4-A\', \'2026-06-01\', \'2026-06-09\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Overdue active borrowing for Siti Aminah (45 days overdue -> will trigger Lost and blacklist on sync)
+        (221, \'Siti Aminah\', \'5-B\', \'2026-05-01\', \'2026-05-10\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW())
+        ')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('
+        INSERT INTO `borrowings` (`book_id`, `student_name`, `student_class`, `borrow_date`, `return_date`, `status`, `fine_amount`, `returned_date`, `payment_proof`, `is_verified`, `id_admin`, `created_at`, `updated_at`) VALUES
+        -- Book 226: Si Anak Pintar (8 borrows)
+        (226, \'Budi Santoso\', \'4-A\', \'2026-06-01\', \'2026-06-08\', \'Returned\', 0, \'2026-06-07\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Siti Aminah\', \'5-B\', \'2026-06-02\', \'2026-06-09\', \'Returned\', 0, \'2026-06-09\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Rian Hidayat\', \'6-A\', \'2026-06-05\', \'2026-06-12\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Lani Wijaya\', \'3-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-16\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Dewi Sartika\', \'4-B\', \'2026-06-12\', \'2026-06-19\', \'Returned\', 0, \'2026-06-19\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Adi Saputra\', \'5-A\', \'2026-06-15\', \'2026-06-22\', \'Returned\', 0, \'2026-06-21\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Fitriani\', \'6-B\', \'2026-06-20\', \'2026-06-27\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        (226, \'Joni Iskandar\', \'3-B\', \'2026-06-24\', \'2026-07-01\', \'Pending\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 221: Kamus Inggris - Indonesia (6 borrows)
+        (221, \'Budi Santoso\', \'4-A\', \'2026-06-03\', \'2026-06-10\', \'Returned\', 0, \'2026-06-10\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Rian Hidayat\', \'6-A\', \'2026-06-06\', \'2026-06-13\', \'Returned\', 0, \'2026-06-12\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Adi Saputra\', \'5-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Gani Kusuma\', \'2-A\', \'2026-06-14\', \'2026-06-21\', \'Returned\', 0, \'2026-06-20\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Hana Maulida\', \'1-A\', \'2026-06-21\', \'2026-06-28\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        (221, \'Lani Wijaya\', \'3-A\', \'2026-06-24\', \'2026-07-01\', \'Pending\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 184: Kamuflase Menyelamatkanku (5 borrows)
+        (184, \'Budi Santoso\', \'4-A\', \'2026-06-04\', \'2026-06-11\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Siti Aminah\', \'5-B\', \'2026-06-08\', \'2026-06-15\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Dewi Sartika\', \'4-B\', \'2026-06-12\', \'2026-06-19\', \'Returned\', 0, \'2026-06-18\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Fitriani\', \'6-B\', \'2026-06-16\', \'2026-06-23\', \'Returned\', 0, \'2026-06-22\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Rian Hidayat\', \'6-A\', \'2026-06-22\', \'2026-06-29\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 179: Koding dan Kecerdasan Artifisial (KA) Kelas V (4 borrows)
+        (179, \'Siti Aminah\', \'5-B\', \'2026-06-05\', \'2026-06-12\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Adi Saputra\', \'5-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-16\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Joni Iskandar\', \'3-B\', \'2026-06-15\', \'2026-06-22\', \'Returned\', 0, \'2026-06-22\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Budi Santoso\', \'4-A\', \'2026-06-23\', \'2026-06-30\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 223: Anak-Anak Minyak (3 borrows)
+        (223, \'Rian Hidayat\', \'6-A\', \'2026-06-07\', \'2026-06-14\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (223, \'Fitriani\', \'6-B\', \'2026-06-14\', \'2026-06-21\', \'Returned\', 0, \'2026-06-20\', NULL, 0, 4, NOW(), NOW()),
+        (223, \'Dewi Sartika\', \'4-B\', \'2026-06-22\', \'2026-06-29\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 180: Koding dan Kecerdasan Artifisial (KA) Kelas VI (2 borrows)
+        (180, \'Rian Hidayat\', \'6-A\', \'2026-06-08\', \'2026-06-15\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (180, \'Fitriani\', \'6-B\', \'2026-06-23\', \'2026-06-30\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 1: E-Plus PAI & Budi Pekerti Kelas 1 (2 borrows)
+        (1, \'Hana Maulida\', \'1-A\', \'2026-06-09\', \'2026-06-16\', \'Returned\', 0, \'2026-06-15\', NULL, 0, 4, NOW(), NOW()),
+        (1, \'Gani Kusuma\', \'2-A\', \'2026-06-24\', \'2026-07-01\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 206: Toby Si Arsitek (1 borrow)
+        (206, \'Joni Iskandar\', \'3-B\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        
+        -- Book 168: E-Modulku Seni Rupa Kelas 4 B (1 borrow)
+        (168, \'Dewi Sartika\', \'4-B\', \'2026-06-11\', \'2026-06-18\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        
+        -- Overdue active borrowing for Budi Santoso (15 days overdue -> will trigger blacklist on sync)
+        (179, \'Budi Santoso\', \'4-A\', \'2026-06-01\', \'2026-06-09\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Overdue active borrowing for Siti Aminah (45 days overdue -> will trigger Lost and blacklist on sync)
+        (221, \'Siti Aminah\', \'5-B\', \'2026-05-01\', \'2026-05-10\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW())
+        ')
+ 4 APPPATH\Commands\SeedPerpustakaan.php(144): CodeIgniter\Database\BaseConnection->query('
+        INSERT INTO `borrowings` (`book_id`, `student_name`, `student_class`, `borrow_date`, `return_date`, `status`, `fine_amount`, `returned_date`, `payment_proof`, `is_verified`, `id_admin`, `created_at`, `updated_at`) VALUES
+        -- Book 226: Si Anak Pintar (8 borrows)
+        (226, \'Budi Santoso\', \'4-A\', \'2026-06-01\', \'2026-06-08\', \'Returned\', 0, \'2026-06-07\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Siti Aminah\', \'5-B\', \'2026-06-02\', \'2026-06-09\', \'Returned\', 0, \'2026-06-09\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Rian Hidayat\', \'6-A\', \'2026-06-05\', \'2026-06-12\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Lani Wijaya\', \'3-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-16\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Dewi Sartika\', \'4-B\', \'2026-06-12\', \'2026-06-19\', \'Returned\', 0, \'2026-06-19\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Adi Saputra\', \'5-A\', \'2026-06-15\', \'2026-06-22\', \'Returned\', 0, \'2026-06-21\', NULL, 0, 4, NOW(), NOW()),
+        (226, \'Fitriani\', \'6-B\', \'2026-06-20\', \'2026-06-27\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        (226, \'Joni Iskandar\', \'3-B\', \'2026-06-24\', \'2026-07-01\', \'Pending\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 221: Kamus Inggris - Indonesia (6 borrows)
+        (221, \'Budi Santoso\', \'4-A\', \'2026-06-03\', \'2026-06-10\', \'Returned\', 0, \'2026-06-10\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Rian Hidayat\', \'6-A\', \'2026-06-06\', \'2026-06-13\', \'Returned\', 0, \'2026-06-12\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Adi Saputra\', \'5-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Gani Kusuma\', \'2-A\', \'2026-06-14\', \'2026-06-21\', \'Returned\', 0, \'2026-06-20\', NULL, 0, 4, NOW(), NOW()),
+        (221, \'Hana Maulida\', \'1-A\', \'2026-06-21\', \'2026-06-28\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        (221, \'Lani Wijaya\', \'3-A\', \'2026-06-24\', \'2026-07-01\', \'Pending\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 184: Kamuflase Menyelamatkanku (5 borrows)
+        (184, \'Budi Santoso\', \'4-A\', \'2026-06-04\', \'2026-06-11\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Siti Aminah\', \'5-B\', \'2026-06-08\', \'2026-06-15\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Dewi Sartika\', \'4-B\', \'2026-06-12\', \'2026-06-19\', \'Returned\', 0, \'2026-06-18\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Fitriani\', \'6-B\', \'2026-06-16\', \'2026-06-23\', \'Returned\', 0, \'2026-06-22\', NULL, 0, 4, NOW(), NOW()),
+        (184, \'Rian Hidayat\', \'6-A\', \'2026-06-22\', \'2026-06-29\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 179: Koding dan Kecerdasan Artifisial (KA) Kelas V (4 borrows)
+        (179, \'Siti Aminah\', \'5-B\', \'2026-06-05\', \'2026-06-12\', \'Returned\', 0, \'2026-06-11\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Adi Saputra\', \'5-A\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-16\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Joni Iskandar\', \'3-B\', \'2026-06-15\', \'2026-06-22\', \'Returned\', 0, \'2026-06-22\', NULL, 0, 4, NOW(), NOW()),
+        (179, \'Budi Santoso\', \'4-A\', \'2026-06-23\', \'2026-06-30\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 223: Anak-Anak Minyak (3 borrows)
+        (223, \'Rian Hidayat\', \'6-A\', \'2026-06-07\', \'2026-06-14\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (223, \'Fitriani\', \'6-B\', \'2026-06-14\', \'2026-06-21\', \'Returned\', 0, \'2026-06-20\', NULL, 0, 4, NOW(), NOW()),
+        (223, \'Dewi Sartika\', \'4-B\', \'2026-06-22\', \'2026-06-29\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 180: Koding dan Kecerdasan Artifisial (KA) Kelas VI (2 borrows)
+        (180, \'Rian Hidayat\', \'6-A\', \'2026-06-08\', \'2026-06-15\', \'Returned\', 0, \'2026-06-14\', NULL, 0, 4, NOW(), NOW()),
+        (180, \'Fitriani\', \'6-B\', \'2026-06-23\', \'2026-06-30\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 1: E-Plus PAI & Budi Pekerti Kelas 1 (2 borrows)
+        (1, \'Hana Maulida\', \'1-A\', \'2026-06-09\', \'2026-06-16\', \'Returned\', 0, \'2026-06-15\', NULL, 0, 4, NOW(), NOW()),
+        (1, \'Gani Kusuma\', \'2-A\', \'2026-06-24\', \'2026-07-01\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Book 206: Toby Si Arsitek (1 borrow)
+        (206, \'Joni Iskandar\', \'3-B\', \'2026-06-10\', \'2026-06-17\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        
+        -- Book 168: E-Modulku Seni Rupa Kelas 4 B (1 borrow)
+        (168, \'Dewi Sartika\', \'4-B\', \'2026-06-11\', \'2026-06-18\', \'Returned\', 0, \'2026-06-17\', NULL, 0, 4, NOW(), NOW()),
+        
+        -- Overdue active borrowing for Budi Santoso (15 days overdue -> will trigger blacklist on sync)
+        (179, \'Budi Santoso\', \'4-A\', \'2026-06-01\', \'2026-06-09\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW()),
+        
+        -- Overdue active borrowing for Siti Aminah (45 days overdue -> will trigger Lost and blacklist on sync)
+        (221, \'Siti Aminah\', \'5-B\', \'2026-05-01\', \'2026-05-10\', \'Borrowed\', 0, NULL, NULL, 0, NULL, NOW(), NOW())
+        ')
+ 5 SYSTEMPATH\CLI\Commands.php(72): App\Commands\SeedPerpustakaan->run([])
+ 6 SYSTEMPATH\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('app:seed-perpustakaan', [])
+ 7 SYSTEMPATH\Boot.php(442): CodeIgniter\CLI\Console->run()
+ 8 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+ 9 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+ERROR - 2026-07-05 15:19:34 --> Column 'id_book' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5', [...], false)
+ 5 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Admin.php(151): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin->dashboard()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-05 15:19:34 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_book' in field list is ambiguous
+[Method: GET, Route: admin/dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 863.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5', [...], false)
+ 2 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Admin.php(151): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin->dashboard()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-05 15:19:34 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_book' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5')
+ 2 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5', [...], false)
+ 4 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Admin.php(151): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin->dashboard()
+ 8 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-07-05 15:19:34 --> [Caused by] mysqli_sql_exception: Column 'id_book' in field list is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(908): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5')
+ 3 SYSTEMPATH\Database\BaseConnection.php(825): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1647): CodeIgniter\Database\BaseConnection->query('SELECT `id_book`, `books`.`title` as `book_title`, COUNT(borrowings.id_borrowing) as borrow_count
+FROM `borrowings`
+JOIN `books` ON `books`.`id_book` = `borrowings`.`id_book`
+GROUP BY `id_book`, `books`.`title`
+ORDER BY `borrow_count` DESC
+ LIMIT 5', [...], false)
+ 5 SYSTEMPATH\Model.php(255): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Admin.php(151): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Admin->dashboard()
+ 9 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+10 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
